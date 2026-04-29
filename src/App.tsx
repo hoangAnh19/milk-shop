@@ -2,12 +2,12 @@ import { useEffect, useState } from 'react'
 import './App.css'
 import productsData from './data/products'
 
-type Product = {
-  id: string
-  name: string
-  price: number
-  description?: string
-}
+// type Product = {
+//   id: string
+//   name: string
+//   price: number
+//   description?: string
+// }
 
 type CartItem = {
   id: string
